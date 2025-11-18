@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Heart rate limits</string>
+    <string name="age">Age</string>
+
+    <!-- %1$.2f = eka arvo kahdella desimaalilla, %2$.2f = toka arvo -->
+    <string name="your_heart_rate_limits_are">
+    Your heart rate limits are %1$s - %2$s
+    </string>
+
+</resources>
